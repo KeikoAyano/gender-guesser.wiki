@@ -2,7 +2,9 @@ gender-guesser Ruby API
 
 ## Ruby virtual environment install
 
-1. Ruby's "venv" feature. Install ruby gem in current directory. Firstly use bundle to initialize the project
+Thanks for https://www.reddit.com/r/ruby/comments/1swj2b4/comment/oifywtt/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button.
+
+1. Ruby's "venv" feature. Install ruby gem in current directory.  Firstly use bundle to initialize the project.
 ```
 bundle config set --local path 'vendor/bundle'
 
