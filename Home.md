@@ -18,3 +18,7 @@ bundle init  # inititialize project and create "Gemfile"
 ```
 bundle install
 ```
+
+## Usage
+
+Create ` GenderGuessor::Detector ` object with initializer. Then call the method ` obj.get_names() ` to get the gender. Gender canbe either Male(mostly Male) or Female(Mostly Female) or none(andy/androgynous, unknown).
